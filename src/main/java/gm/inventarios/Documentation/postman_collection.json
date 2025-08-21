@@ -1,0 +1,142 @@
+{
+	"info": {
+		"_postman_id": "7ced7a52-483a-4a91-ad61-1b0095ffffa9",
+		"name": "Inventarios Backend",
+		"description": "Colección de endpoints del Sistema de Inventarios de Productos (Spring Boot + MySQL)",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "46166948",
+		"_collection_link": "https://jorge-6664385.postman.co/workspace/015a7f9f-4271-456c-8135-599b6e55cc1c/collection/46166948-7ced7a52-483a-4a91-ad61-1b0095ffffa9?action=share&source=collection_link&creator=46166948"
+	},
+	"item": [
+		{
+			"name": "Listar productos",
+			"protocolProfileBehavior": {
+				"disabledSystemHeaders": {}
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Accept",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "http://localhost:8080/inventario-app/productos",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"inventario-app",
+						"productos"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Obtener producto por ID",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/inventario-app/productos/10",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"inventario-app",
+						"productos",
+						"10"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Crear producto",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"descripcion\": \"Teclado Mecánico\",\n  \"precio\": 49.99,\n  \"existencia\": 15\n}"
+				},
+				"url": {
+					"raw": "http://localhost:8080/inventario-app/productos",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"inventario-app",
+						"productos"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Actualizar producto",
+			"request": {
+				"method": "PUT",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"descripcion\": \"Teclado Membrana\",\n  \"precio\": 25,\n  \"existencia\": 10\n}"
+				},
+				"url": {
+					"raw": "http://localhost:8080/inventario-app/productos/10",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"inventario-app",
+						"productos",
+						"10"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Eliminar producto",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/inventario-app/productos/10",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"inventario-app",
+						"productos",
+						"10"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
